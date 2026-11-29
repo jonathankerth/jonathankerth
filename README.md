@@ -22,18 +22,18 @@ I'm a full-stack engineer on PGE's internal operations tools, the apps people us
 - Built a new outage dashboard (the UI, Python API endpoints, and PostgreSQL queries) that outage coordinators and leadership use to track outages. About 15 people use it on a normal day and up to 150 during storms.
 - Fixed outage pages that were timing out at the 30-second Lambda limit on ~1M rows by paginating the queries, adding indexes on Amazon RDS (PostgreSQL) through Liquibase, and loading the summary before the list.
 - Helped build a storm-prediction tool our meteorologists use to decide how many crews to stage before a storm.
-- Built a dispatcher upload tool and crew-board TV display that 12 dispatchers use every day. It replaced printed boards that had to be reprinted after every change.
+- Built a dispatcher upload tool and crew-board TV display that 12 dispatchers use every day. It replaced printed boards that had to be reprinted after every change and saves about 30 minutes per shift.
 - Built Kiro agents for docs, Jira, and PR review. All 20 engineers on the team use the docs and Jira agents, and a doc update went from about an hour to a few minutes.
 - Build and maintain Python Lambda pipelines that feed company-wide Snowflake reporting, refreshing millions of rows every 15 minutes.
 
-### [ToffeeLinks](https://toffeelinks.app)
+### [Toffee Links](https://toffeelinks.app)
 
 A football transfer-news app I co-founded. I'm the only developer, and I work with a partner who designs it and reviews the transfer rumors. It gets 100 to 200 daily users during transfer windows, and fans have cast over 16,000 votes.
 
 - Next.js and TypeScript frontend with fan voting, a source-reliability leaderboard, shareable pages, and Stripe supporter payments.
 - Python ingestion on GCP Cloud Functions. Every 6 hours a Claude (Anthropic API) job sorts new social posts so my partner can review them.
-- Cut the homepage from 320 requests and 3+ MB down to 167 requests and 1 MB.
-- 4,500+ Vitest tests plus Playwright and pytest suites run before every push.
+- Cut the homepage from 320 image requests and 3+ MB down to 167 requests and 1 MB.
+- 4,800+ automated tests across Vitest, Playwright, and pytest, with the 4,500-test Vitest suite running before every push.
 
 ---
 
@@ -51,4 +51,4 @@ A football transfer-news app I co-founded. I'm the only developer, and I work wi
 
 ## Outside of work
 
-I've been to 6 of 7 continents, and I'm visiting the last one in December. I also cook a lot, read fantasy books, and speak conversational Spanish.
+I've been to 6 of 7 continents, and I'm visiting the last one in December. I also cook a lot, read fantasy books, and am learning Spanish.
