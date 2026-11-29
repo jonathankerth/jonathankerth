@@ -9,7 +9,7 @@ I work across the UI, REST APIs, and SQL databases.
 **Portland General Electric** (full-stack engineer, internal tools)
 
 - Built a new outage dashboard, UI plus the Python API endpoints and PostgreSQL queries, that outage coordinators and leadership use to track outages (15 people on a normal day, up to 150 during storms)
-- Fixed outage pages that were timing out at the 30-second Lambda limit on ~1M rows. I paginated the queries, added indexes on Amazon RDS (PostgreSQL) through Liquibase, and loaded the summary before the list
+- Fixed outage pages that were timing out at the 30-second Lambda limit on ~1M rows by paginating the queries, adding indexes on Amazon RDS (PostgreSQL) through Liquibase, and loading the summary before the list
 - Helped build a storm-prediction tool our meteorologists use to decide how many crews to stage before a storm
 - Built a dispatcher upload tool and crew-board TV display that 12 dispatchers use every day, replacing printed boards
 - Built Kiro agents for docs, Jira, and PR review. All 20 engineers on the team use the docs and Jira agents, and doc updates went from about an hour to a few minutes
@@ -43,4 +43,4 @@ I'm looking for a new full-stack role, ideally at an early-stage company.
 
 ### Outside of work
 
-Been to 6 of 7 continents (last one in December). I cook a lot, read fantasy, and speak conversational Spanish.
+Been to 6 of 7 continents (last one in December). I cook a lot, read fantasy books, and speak conversational Spanish.
