@@ -7,7 +7,7 @@ Day to day I work across the UI, REST APIs, and SQL databases.
 I'm looking for my next full-stack role, anywhere from UI-heavy to an even split of
 frontend and backend, ideally at an early-stage company.
 
-[Resume](https://jonathankerth.github.io/resume_plain/) · [Resume (PDF)](https://jonathankerth-resume.s3.us-west-2.amazonaws.com/Jonathan-Gallardo-Kerth-Resume.pdf) ·
+[Resume (PDF)](https://jonathankerth-resume.s3.us-west-2.amazonaws.com/Jonathan-Gallardo-Kerth-Resume.pdf) ·
 [Portfolio](https://www.jonathankerth.com) · [LinkedIn](https://www.linkedin.com/in/jonathankerth/) ·
 [Email](mailto:jonathanpkerth@gmail.com)
 
