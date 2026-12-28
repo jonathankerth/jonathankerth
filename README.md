@@ -2,7 +2,7 @@
 
 I'm a full-stack engineer in Portland, OR. I build React, TypeScript, and Next.js apps
 and the Python and Node.js APIs behind them, mostly serverless on AWS and GCP.
-Day to day I work across the UI, REST APIs, and SQL databases.
+Day to day, I work across the UI, REST APIs, and SQL databases.
 
 I'm looking for my next full-stack role, anywhere from UI-heavy to an even split of
 frontend and backend, ideally at an early-stage company.
@@ -51,4 +51,4 @@ A football transfer-news app I co-founded. I'm the only developer, and I work wi
 
 ## Outside of work
 
-I've been to 6 of 7 continents, and I'm visiting the last one in December. I also cook a lot, read fantasy books, and am learning Spanish.
+I've been to all 7 continents, most recently Antarctica. I also cook a lot, read fantasy books, and am a home lab enthusiast, with one NAS holding all my photo backups and another storing my front- and back-door camera footage securely and locally.
