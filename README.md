@@ -7,7 +7,7 @@ Day to day, I work across the UI, REST APIs, and SQL databases.
 I'm looking for my next full-stack role, anywhere from UI-heavy to an even split of
 frontend and backend, ideally at an early-stage company.
 
-[Resume (PDF)](https://jonathankerth-resume.s3.us-west-2.amazonaws.com/Jonathan-Gallardo-Kerth-Resume.pdf) ·
+[Resume (PDF)](https://www.jonathankerth.com/Jonathan-Gallardo-Kerth-Resume.pdf) ·
 [Portfolio](https://www.jonathankerth.com) · [LinkedIn](https://www.linkedin.com/in/jonathankerth/) ·
 [Email](mailto:jonathanpkerth@gmail.com)
 
@@ -19,7 +19,7 @@ frontend and backend, ideally at an early-stage company.
 
 I'm a full-stack engineer on PGE's internal operations tools, the apps people use to track outages, plan for storms, and dispatch field crews.
 
-- Helped build a storm-prediction tool from scratch, across the full stack. Our meteorologists use it to decide how many crews to stage before a storm and to predict storm damage.
+- Led the build of a storm-prediction tool from scratch, across the full stack, except for the machine learning. Our meteorologists use it to decide how many crews to stage before a storm and to predict storm damage.
 - Built a new page on the outage dashboard (the UI, Python API endpoints, and PostgreSQL queries) that shows open and restored outages by location and feeder, and clarified the filters that separate storm outages from planned ones. About 15 people use it on a normal day and up to 150 during storms.
 - Fixed outage pages that were timing out at the 30-second Lambda limit on ~1M rows by paginating the queries, adding indexes on Amazon RDS (PostgreSQL) through Liquibase, and loading the summary before the list.
 - Met with dispatchers to find out why nobody used the equipment assignment feature, then replaced its 30-second reload on every save with optimistic updates in React. It saves each of our 12 dispatchers 5 to 10 minutes a day.
